@@ -1,0 +1,31 @@
+section {
+    h2{
+        text-align: center;
+        margin-bottom: 24px;
+        margin-top: 64px;
+        font-size: 84px;
+        color: rgb(158, 13, 13);
+    }
+    >.order-div {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+
+        >.order {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+
+            >img {
+                width: 128px;
+                height: 128px;
+            }
+            >span{
+                font-weight: 600;
+                font-size: 46px;
+                text-align: center;
+            }
+        }
+    }
+
+}
